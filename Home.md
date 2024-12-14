@@ -2,13 +2,14 @@
 
 zlmediakit pro版本支持基于ffmpeg的转码能力，在开源版本强大功能的基础上，新增支持如下能力：
 
-- 1、音视频间任意转码(包括h265/h264/opus/g711/aac等)。
+- 1、音视频间任意转码(包括h265/h264/opus/g711/aac/g722/g722.1/mp3/svac等)。
 - 2、基于配置文件的转码，支持设置比特率，codec类型等参数。
 - 3、基于http api的动态增减转码，支持设置比特率，分辨率倍数，codec类型、滤镜等参数。
 - 4、支持硬件、软件自适应转码。
 - 5、支持按需转码，有人观看才转码。
 - 6、支持负载过高时，转码主动降低帧率且不花屏。
 - 7、支持滤镜，支持添加osd文本以及logo角标等能力。
+- 8、支持全硬件编解码与滤镜，防止显存与内存频繁拷贝。
 
 <img src="https://upload-images.jianshu.io/upload_images/8409177-05174aef527943e5.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/200" alt="图片.png" style="zoom:50%;" />
 
