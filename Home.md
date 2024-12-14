@@ -68,6 +68,9 @@ hw_encoder=1
 #是否启用硬件编码器
 hw_decoder=1
 
+#全硬件转码类型，比如cuda/qsv/vulkan/videotoolbox/ascend等
+hwaccel=
+
 #解码线程数，最大16个，音频强制为1个
 decoder_threads=4
 #编码线程数，最大16个，音频强制为1个
