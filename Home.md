@@ -10,6 +10,7 @@ zlmediakit pro版本支持基于ffmpeg的转码能力，在开源版本强大功
 - 6、支持负载过高时，转码主动降低帧率且不花屏。
 - 7、支持滤镜，支持添加osd文本以及logo角标等能力。
 - 8、支持全硬件编解码与滤镜，防止显存与内存频繁拷贝。
+- 9、支持视频处理插件，支持人员、车辆等目标AI识别。
 
 <img src="https://upload-images.jianshu.io/upload_images/8409177-05174aef527943e5.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/200" alt="图片.png" style="zoom:50%;" />
 
