@@ -45,8 +45,6 @@ force=0
 video_codec=H264
 #视频转码后的目标比特率，默认为0(如果是h265转码h264，bitrate默认翻倍否则相等)
 video_bitrate=4000000
-#转码视频宽高拉伸比例，取值范围0.1~10
-video_scale=1
 #视频编码器设置选项
 video_encoder_opt=zerolatency=1,preset=ultrafast,profile=high,tune=zerolatency,nal-hrd=vbr
 
@@ -119,7 +117,6 @@ zlmediakit同时还提供基于http api的转码方式，这种方式支持的�
 |        `add`        |  `int`   |                      1：添加转码; 0: 删除转码                       |  Y   |
 |    `video_codec`    | `string` |              视频转码的codec,支持H264/H265/JPEG/copy              |  Y   |
 |   `video_bitrate`   |  `int`   |                         转码后视频的比特率                          |  N   |
-|    `video_scale`    | `float`  |                   转码视频宽高拉伸比例，取值范围0.1~10                    |  N   |
 | `video_encoder_opt` | `string` | 视频编码器配置参数，例如preset=ultrafast,profile=high,tune=zerolatency |  N   |
 |    `audio_codec`    | `string` |       音频转码codec，支持mpeg4-generic/PCMA/PCMU/opus/copy        |  Y   |
 |   `audio_bitrate`   |  `int`   |                          转码后音频比特率                          |  N   |
