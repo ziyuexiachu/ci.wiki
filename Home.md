@@ -127,16 +127,12 @@ paint=1
 suffix=
 
 [transcode_1080p]
-#suffix后缀务必与transcode_后缀相同
-suffix=1080p
 filter=scale=1920:1080
 # 4Mb/s
 video_bitrate=4000000
 #其他转码参数参考3.1
 
 [transcode_720p]
-#suffix后缀务必与transcode_后缀相同
-suffix=720p
 filter=scale=1280:720
 # 1Mb/s
 video_bitrate=1000000
