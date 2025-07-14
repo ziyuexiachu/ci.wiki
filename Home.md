@@ -139,7 +139,7 @@ video_bitrate=1000000
 #其他转码参数参考3.1
 ```
 如果原始流id为`test`, 那么播放`test_1080p`时，zlm会自动采用`[transcode_1080p]`下的转码参数转码并生成`test_1080p`转码流，
-`[transcode_720p]`以此类推，当该转码流无人观看时，则会自动关闭转码。
+`[transcode_720p]`以此类推，当该转码流无人观看时，则会自动关闭转码，如果需要无人观看时保持一致转码，可以在[transcode]下新增配置项`const_transcode=1080p,720p`
 
 ## 3.3 基于http api的转码
 
