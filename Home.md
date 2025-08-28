@@ -112,7 +112,7 @@ paint=1
 
 例如源视频地址为：rtmp://127.0.0.1/live/test, 那么转码后地址即为：rtmp://127.0.0.1/live/test_H264。
 
-当配置文件修改为`suffix=null`时，转码后流会直接替换原始流(不会有`_suffix`后缀)
+当配置文件修改为`suffix=null`时，转码后流会直接替换原始流(不会有`_suffix`后缀),如果需要播放原始流，可以在url上加上'?origin_stream=1'后缀
 ；替换模式下，建议`rtsp.directProxy/rtmp.directProxy`都设置为0。
 
 如果源视频编码格式与目标编码格式一致，那么zlmediakit为了确保性能最优，将直接拷贝流数据(不会编码)。
